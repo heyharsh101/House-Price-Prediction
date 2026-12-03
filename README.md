@@ -46,3 +46,9 @@ Run the following from the repository root after preparing the split manifests.
 ```
 
 The trainer resumes completed candidates and verifies saved fitted pipelines. Inputs and code fingerprints protect search checkpoints. Each split and family has a results/experiments/phase3 subdirectory containing candidate fold scores, timing, fitted model parameters and training metrics. comparison.csv summarizes the selected configurations. selection.json records six winners and points to the deployment pipeline under artifacts/phase3. Load trusted local pipelines with joblib from the project root so Python can import src.preparation. Supply normalized property keys and interpret predictions as historical USD.
+
+## Phase 4 final evaluation
+
+Run `.\.venv\Scripts\python.exe -m scripts.evaluate` after Phase 3. Eighteen per-model JSON calibration records in artifacts/phase4 identify the frozen model, dataset and split by SHA-256. Use the matching q_usd with src.conformal.intervals. Intervals are symmetric and unclipped. Each calibration uses only its own partition and its own frozen model.
+
+The five CSVs in results/metrics/phase4 include individual sale predictions, model comparisons, interval metrics, neighbourhood summaries and unweighted cross-seed means and sample standard deviations. Error and bias use predicted minus actual USD. Coverage includes both endpoints. Small-sample flags mark groups with fewer than 20 test sales. Repeated partitions can overlap. Nine plots in results/figures/phase4 include primary test examples in original manifest order. Run `.\.venv\Scripts\python.exe -m pytest -q` for the full verification suite.
