@@ -1,0 +1,71 @@
+{
+  "AmesHousing.txt": {
+    "source_url": "https://jse.amstat.org/v19n3/decock/AmesHousing.txt",
+    "sha256": "6cfe6cb525ba437de428653a1040e2aed7d696640bf75203786a6d7a0e67cfcc",
+    "bytes": 960807,
+    "downloaded_on": "2026-12-03",
+    "rows": 2930,
+    "columns": 82,
+    "target": "SalePrice",
+    "currency": "USD",
+    "grouping_column": "Neighborhood",
+    "neighborhoods": 28,
+    "sale_years": [
+      2006,
+      2007,
+      2008,
+      2009,
+      2010
+    ],
+    "price_range": [
+      12789,
+      755000
+    ],
+    "unique_parcels": 2930,
+    "blank_cells": {
+      "Lot Frontage": 490,
+      "Garage Yr Blt": 159,
+      "Mas Vnr Type": 23,
+      "Mas Vnr Area": 23,
+      "Bsmt Exposure": 4,
+      "BsmtFin Type 2": 2,
+      "Bsmt Qual": 1,
+      "Bsmt Cond": 1,
+      "BsmtFin Type 1": 1,
+      "BsmtFin SF 1": 1,
+      "BsmtFin SF 2": 1,
+      "Bsmt Unf SF": 1,
+      "Total Bsmt SF": 1,
+      "Bsmt Full Bath": 2,
+      "Bsmt Half Bath": 2,
+      "Garage Finish": 2,
+      "Electrical": 1,
+      "Garage Cars": 1,
+      "Garage Area": 1,
+      "Garage Qual": 1,
+      "Garage Cond": 1
+    },
+    "literal_na_cells": {
+      "Alley": 2732,
+      "Pool QC": 2917,
+      "Fence": 2358,
+      "Misc Feature": 2824,
+      "Fireplace Qu": 1422,
+      "Garage Type": 157,
+      "Garage Finish": 157,
+      "Garage Qual": 158,
+      "Garage Cond": 158,
+      "Bsmt Qual": 79,
+      "Bsmt Cond": 79,
+      "Bsmt Exposure": 79,
+      "BsmtFin Type 1": 79,
+      "BsmtFin Type 2": 79
+    }
+  },
+  "DataDocumentation.txt": {
+    "source_url": "https://jse.amstat.org/v19n3/decock/DataDocumentation.txt",
+    "sha256": "93d741d17422cca39584c6f03fd3f45194501101790bd8241e33d21c991e3eed",
+    "bytes": 19653,
+    "downloaded_on": "2026-12-03"
+  }
+}
