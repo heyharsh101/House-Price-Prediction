@@ -1,0 +1,71 @@
+{
+  "random_42": {
+    "counts": {
+      "train": 1758,
+      "test": 586,
+      "calibration": 586
+    },
+    "parcel_disjoint": true,
+    "neighborhood_disjoint": false
+  },
+  "random_52": {
+    "counts": {
+      "train": 1758,
+      "test": 586,
+      "calibration": 586
+    },
+    "parcel_disjoint": true,
+    "neighborhood_disjoint": false
+  },
+  "random_62": {
+    "counts": {
+      "train": 1758,
+      "test": 586,
+      "calibration": 586
+    },
+    "parcel_disjoint": true,
+    "neighborhood_disjoint": false
+  },
+  "neighborhood_42": {
+    "counts": {
+      "train": 1759,
+      "calibration": 592,
+      "test": 579
+    },
+    "parcel_disjoint": true,
+    "neighborhood_disjoint": true
+  },
+  "neighborhood_52": {
+    "counts": {
+      "train": 1762,
+      "test": 601,
+      "calibration": 567
+    },
+    "parcel_disjoint": true,
+    "neighborhood_disjoint": true
+  },
+  "neighborhood_62": {
+    "counts": {
+      "train": 1770,
+      "test": 595,
+      "calibration": 565
+    },
+    "parcel_disjoint": true,
+    "neighborhood_disjoint": true
+  },
+  "data": {
+    "rows": 2930,
+    "columns": 82,
+    "repeated_pid": 0,
+    "chronology_counts": {
+      "construction_after_sale": 1,
+      "remodel_after_sale": 3,
+      "remodel_before_construction": 1,
+      "garage_year_after_sale": 2,
+      "large_living_area_over_4000_sqft": 5,
+      "negative_selected_measurement": 0,
+      "invalid_quality_or_condition": 0
+    },
+    "raw_sha256": "6cfe6cb525ba437de428653a1040e2aed7d696640bf75203786a6d7a0e67cfcc"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "seconds": 1.1073905000012019,
+  "max_prediction_difference_first_100_train": 0.0,
+  "parameters": {
+    "subsample": 0.9,
+    "reg_lambda": 4.0,
+    "reg_alpha": 2.0,
+    "n_estimators": 450,
+    "min_child_weight": 1,
+    "max_depth": 3,
+    "learning_rate": 0.08,
+    "colsample_bytree": 0.9
+  }
+}

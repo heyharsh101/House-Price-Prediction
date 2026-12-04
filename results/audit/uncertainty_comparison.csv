@@ -1,0 +1,5 @@
+split,policy,n,coverage,mean_width,negative_lower
+random_42,unclipped,586,0.9044368600682594,70063.84375,0
+random_42,nonnegative_clipped_analysis_only,586,0.9044368600682594,70063.84375,0
+neighborhood_42,unclipped,579,0.9309153713298791,107408.75,1
+neighborhood_42,nonnegative_clipped_analysis_only,579,0.9309153713298791,107406.95724713946,0

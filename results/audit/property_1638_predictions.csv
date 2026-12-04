@@ -1,0 +1,3 @@
+protocol,seed,model,order,pid,neighborhood,actual,predicted,lower,upper,error,covered
+random,42,xgb,1638,527216080,StoneBr,591587.0,427403.71875,392371.796875,462435.640625,-164183.28125,False
+neighborhood,62,xgb,1638,527216080,StoneBr,591587.0,287614.3125,235975.375,339253.25,-303972.6875,False

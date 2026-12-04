@@ -1,0 +1,19 @@
+﻿ M ARCHITECTURE.md
+MM PROJECT_STATUS.md
+MM README.md
+MM RESEARCH_PROTOCOL.md
+A  scripts/explain.py
+A  scripts/stability.py
+A  src/explanation.py
+A  tests/test_explanation.py
+A  tests/test_stability.py
+?? app.py
+?? results/audit/
+?? results/summary.json
+?? run_app.bat
+?? scripts/check_app_artifacts.py
+?? scripts/consolidate.py
+?? scripts/robustness.py
+?? src/inference.py
+?? tests/test_app.py
+?? tests/test_robustness.py

@@ -1,0 +1,14 @@
+{
+  "partition": "previously_evaluated_test_retrospective",
+  "mae": 13863.670441819539,
+  "rmse": 21290.200448600946,
+  "r2": 0.9223135123680448,
+  "bias": 681.3241720883105,
+  "success": 586,
+  "n": 586,
+  "calibration_n": 586,
+  "k": 529,
+  "q": 31875.6796875,
+  "coverage": 0.9078498293515358,
+  "mean_width": 63751.359375
+}

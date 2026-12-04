@@ -1,0 +1,30 @@
+{
+  "clean": {
+    "n": 100,
+    "max_additivity_error": 0.4767411055509001,
+    "max_tolerance_fraction": 0.7434614222107689,
+    "positive_count": 854,
+    "negative_count": 1146,
+    "background_training_only": true
+  },
+  "missing": {
+    "n": 100,
+    "max_additivity_error": 0.4274906220380217,
+    "max_tolerance_fraction": 0.6949286623425388,
+    "positive_count": 781,
+    "negative_count": 1219,
+    "background_training_only": true
+  },
+  "unseen": {
+    "n": 100,
+    "max_additivity_error": 0.5191079380456358,
+    "max_tolerance_fraction": 0.8137381670469663,
+    "positive_count": 841,
+    "negative_count": 1159,
+    "background_training_only": true
+  },
+  "global_importance": {
+    "n": 150,
+    "max_absolute_difference": 0.0
+  }
+}
